@@ -1,0 +1,26 @@
+﻿{
+  "name": "contextkit",
+  "version": "0.1.0",
+  "description": "Optimize project context and instruction files for AI coding agents",
+  "type": "module",
+  "bin": { "contextkit": "dist/src/cli.js" },
+  "main": "dist/src/index.js",
+  "types": "dist/src/index.d.ts",
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "cli": "node dist/src/cli.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node --test dist/test/*.test.js",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": ["ai-agents", "context", "agents-md", "claude-md", "developer-tools", "cli", "prompt-engineering"],
+  "author": "ContextKit contributors",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/yasirusman85/contextkit.git" },
+  "bugs": { "url": "https://github.com/yasirusman85/contextkit/issues" },
+  "homepage": "https://github.com/yasirusman85/contextkit#readme",
+  "engines": { "node": ">=20" },
+  "devDependencies": { "@types/node": "^22.10.0", "typescript": "^5.7.0" },
+  "sideEffects": false
+}
